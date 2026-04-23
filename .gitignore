@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+
+# LeRobot source (vendored dependency, has its own repo)
+lerobot/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+miniforge/
+miniconda/
+anaconda/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Data — demonstrations and datasets (can be large)
+data/
+datasets/
+*.hdf5
+*.h5
+*.bag
+*.mcap
+
+# Model checkpoints and outputs
+outputs/
+checkpoints/
+runs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Weights & Biases
+wandb/
+
+# HuggingFace cache
+.cache/
+~/.cache/huggingface/
+
+# Spot SDK / credentials
+*.pem
+*.key
+*.crt
+spot_credentials.json
+robot_config.json
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+CLAUDE.md
